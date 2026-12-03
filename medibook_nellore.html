@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#0b2340">
+<title>MediBook | Nellore Healthcare Appointments</title>
+<style>
+:root{--bg:#f4f8fc;--surface:#fff;--surface2:#edf4f8;--text:#142b43;--muted:#64788c;--primary:#126b78;--primary2:#0c5263;--accent:#20b99a;--line:#dce7ee;--shadow:0 12px 35px #173b5512;--danger:#c43c4b;--success:#16845e}
+[data-theme="dark"]{--bg:#0c1724;--surface:#142437;--surface2:#1b3045;--text:#edf6fb;--muted:#a6b9c8;--primary:#45b8c0;--primary2:#2b929e;--accent:#44d2ae;--line:#294156;--shadow:0 12px 35px #0005;--danger:#ff7885;--success:#55d9a5}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--text);font-family:Inter,ui-sans-serif,system-ui,-apple-system,Segoe UI,Arial,sans-serif;transition:background .25s,color .25s}button,input,select,textarea{font:inherit}button{cursor:pointer}.wrap{width:min(1160px,92%);margin:auto}.topbar{background:var(--surface);border-bottom:1px solid var(--line);position:sticky;top:0;z-index:20;backdrop-filter:blur(12px)}.nav{height:72px;display:flex;align-items:center;justify-content:space-between;gap:18px}.brand{display:flex;align-items:center;gap:10px;font-size:22px;font-weight:850;letter-spacing:-.7px}.brandmark{width:38px;height:38px;border-radius:13px;background:linear-gradient(145deg,var(--primary),var(--accent));color:white;display:grid;place-items:center;font-size:24px}.brand span em{font-style:normal;color:var(--primary)}.navlinks{display:flex;align-items:center;gap:22px}.navlinks a{color:var(--muted);text-decoration:none;font-size:14px;font-weight:650}.navlinks a:hover{color:var(--primary)}.navright{display:flex;gap:9px;align-items:center}.btn{border:0;border-radius:12px;padding:11px 16px;background:var(--primary);color:white;font-weight:750;box-shadow:0 5px 14px #126b7822;transition:.2s}.btn:hover{transform:translateY(-2px);background:var(--primary2)}.btn.outline{background:transparent;color:var(--primary);border:1px solid var(--primary);box-shadow:none}.btn.soft{background:var(--surface2);color:var(--text);box-shadow:none}.btn.danger{background:var(--danger)}.btn.small{padding:8px 11px;font-size:13px}.iconbtn{width:40px;height:40px;border:1px solid var(--line);border-radius:12px;background:var(--surface);color:var(--text);font-size:18px}.hero{padding:58px 0 48px;background:radial-gradient(circle at 82% 18%,#31b99a26,transparent 26%),linear-gradient(125deg,var(--surface),var(--bg));border-bottom:1px solid var(--line)}.hero-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:36px;align-items:center}.eyebrow{display:inline-flex;gap:8px;align-items:center;color:var(--primary);font-size:12px;font-weight:850;letter-spacing:1.3px;text-transform:uppercase}.hero h1{font-size:clamp(36px,5vw,58px);line-height:1.05;letter-spacing:-2.2px;margin:16px 0}.hero h1 span{color:var(--primary)}.hero p{color:var(--muted);font-size:17px;line-height:1.7;max-width:580px}.hero-actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:24px}.hero-art{min-height:300px;border-radius:28px;background:linear-gradient(145deg,#0d5267,#147e82 58%,#28b99a);padding:24px;color:white;position:relative;overflow:hidden;box-shadow:0 24px 60px #0c596333}.hero-art:before,.hero-art:after{content:"";position:absolute;border:1px solid #ffffff35;border-radius:50%;width:260px;height:260px;right:-50px;top:-90px}.hero-art:after{width:180px;height:180px;right:30px;top:90px}.art-card{position:absolute;z-index:1;background:#ffffffed;color:#17354a;border-radius:18px;padding:16px;box-shadow:0 14px 35px #002b3833}.art-main{left:24px;bottom:25px;width:65%}.art-main strong{font-size:17px}.art-mini{right:22px;top:25px;width:42%;font-size:13px}.art-icon{font-size:42px;margin-bottom:8px}.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:30px;max-width:510px}.stat{border-left:2px solid var(--accent);padding-left:12px}.stat strong{display:block;font-size:21px}.stat small{color:var(--muted)}section{padding:54px 0}.section-head{display:flex;align-items:end;justify-content:space-between;gap:18px;margin-bottom:23px}.section-head h2{font-size:30px;letter-spacing:-.8px;margin:6px 0}.section-head p{margin:0;color:var(--muted)}.search-panel{background:var(--surface);padding:16px;border:1px solid var(--line);border-radius:18px;box-shadow:var(--shadow);display:grid;grid-template-columns:1.4fr 1fr 1fr auto;gap:10px;margin-top:25px}.field{display:flex;flex-direction:column;gap:7px}.field label{font-size:12px;color:var(--muted);font-weight:750}.field input,.field select,.field textarea{width:100%;border:1px solid var(--line);background:var(--bg);color:var(--text);border-radius:11px;padding:12px 13px;outline:none}.field input:focus,.field select:focus,.field textarea:focus{border-color:var(--primary);box-shadow:0 0 0 3px #20b99a22}.search-panel .btn{align-self:end;height:44px}.chips{display:flex;gap:8px;flex-wrap:wrap;margin-top:17px}.chip{border:1px solid var(--line);border-radius:999px;padding:8px 13px;color:var(--muted);background:var(--surface);font-size:13px;font-weight:700}.chip.active,.chip:hover{background:var(--primary);border-color:var(--primary);color:white}.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:17px}.card{background:var(--surface);border:1px solid var(--line);border-radius:18px;overflow:hidden;box-shadow:var(--shadow);transition:.22s}.card:hover{transform:translateY(-4px);box-shadow:0 18px 40px #173b551c}.hospital-img{height:170px;background:linear-gradient(135deg,#d5eff0,#e9f1fa);display:grid;place-items:center;font-size:54px;position:relative;overflow:hidden}.hospital-img img{width:100%;height:100%;object-fit:cover;display:block}.hospital-img iframe{width:100%;height:100%;border:0;display:block}.doctor-avatar{width:76px;height:76px;flex:0 0 76px;border-radius:18px;background:linear-gradient(145deg,#d8f0ee,#e6edf8);color:#126b78;display:grid;place-items:center;font-size:24px;font-weight:850;border:2px solid var(--line)}.hospital-img span{position:absolute;bottom:12px;left:13px;background:#ffffffed;color:#17354a;border-radius:8px;padding:6px 9px;font-size:11px;font-weight:800}.card-body{padding:17px}.card h3{margin:0 0 7px;font-size:18px}.muted{color:var(--muted)}.card p{color:var(--muted);font-size:13px;line-height:1.55;margin:7px 0}.tagrow{display:flex;gap:6px;flex-wrap:wrap;margin:12px 0}.tag{font-size:11px;padding:5px 8px;background:var(--surface2);border-radius:7px;color:var(--primary);font-weight:750}.card-actions{display:flex;gap:8px;margin-top:14px}.card-actions .btn{flex:1}.doctor-card{padding:17px}.doctor-top{display:flex;gap:13px;align-items:center}.doctor-photo{width:76px;height:76px;border-radius:18px;object-fit:cover;background:var(--surface2);border:2px solid var(--line)}.doctor-card h3{font-size:16px}.doctor-card .specialty{color:var(--primary);font-size:13px;font-weight:800}.doctor-meta{display:grid;grid-template-columns:1fr 1fr;gap:9px;background:var(--surface2);border-radius:12px;padding:11px;margin:13px 0}.doctor-meta div{font-size:12px;color:var(--muted)}.doctor-meta strong{display:block;color:var(--text);font-size:13px;margin-top:3px}.availability-note{font-size:11px;color:var(--muted);padding:8px 0;border-top:1px solid var(--line)}.notice{border:1px solid #e5c98b;background:#fff7df;color:#70521b;border-radius:12px;padding:12px 14px;font-size:12px;line-height:1.55;margin:18px 0}.dark-notice{background:var(--surface2);border-color:var(--line);color:var(--muted)}.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}.step{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:18px}.step b{width:34px;height:34px;display:grid;place-items:center;background:var(--surface2);border-radius:11px;color:var(--primary);margin-bottom:13px}.step h3{font-size:15px;margin:0 0 7px}.step p{font-size:13px;color:var(--muted);line-height:1.55;margin:0}.appointments{display:grid;gap:12px}.appt{display:flex;align-items:center;justify-content:space-between;gap:14px;background:var(--surface);border:1px solid var(--line);border-radius:15px;padding:15px}.appt h3{font-size:15px;margin:0 0 5px}.appt p{font-size:12px;color:var(--muted);margin:3px 0}.status{display:inline-block;padding:5px 8px;border-radius:99px;background:#dff6ed;color:#08744f;font-size:11px;font-weight:850}.empty{background:var(--surface);border:1px dashed var(--line);border-radius:16px;padding:28px;text-align:center;color:var(--muted)}footer{padding:35px 0;background:#0b2340;color:#dceaf2}footer .foot{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}footer p{font-size:13px;color:#a9bdcb;max-width:560px;line-height:1.6}footer a{color:#c7f5e9;text-decoration:none}.modal{position:fixed;inset:0;background:#071827aa;display:none;align-items:center;justify-content:center;padding:18px;z-index:50}.modal.open{display:flex}.modal-box{background:var(--surface);color:var(--text);border-radius:20px;width:min(620px,100%);max-height:92vh;overflow:auto;box-shadow:0 30px 80px #0005}.modal-head{padding:20px 22px;border-bottom:1px solid var(--line);display:flex;justify-content:space-between;align-items:center}.modal-head h2{font-size:21px;margin:0}.modal-content{padding:20px 22px}.form-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}.full{grid-column:1/-1}.slot-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin:9px 0 15px}.slot{padding:10px 6px;border:1px solid var(--line);background:var(--bg);color:var(--text);border-radius:10px;font-size:12px;font-weight:750}.slot.selected{background:var(--primary);color:white;border-color:var(--primary)}.slot:disabled{opacity:.38;text-decoration:line-through;cursor:not-allowed}.modal-actions{display:flex;gap:9px;justify-content:flex-end;margin-top:18px}.toast{position:fixed;bottom:20px;right:20px;background:#12344a;color:white;padding:13px 17px;border-radius:12px;box-shadow:0 10px 35px #0003;z-index:90;max-width:min(380px,90vw);display:none}.toast.show{display:block;animation:pop .25s}@keyframes pop{from{transform:translateY(12px);opacity:0}to{transform:none;opacity:1}}.reminder-banner{display:none;background:#e1f8ef;color:#07583d;border:1px solid #a8e5cd;padding:13px 16px;border-radius:13px;margin:18px 0;font-size:13px}.reminder-banner.show{display:block}.hide{display:none!important}.tiny{font-size:11px;color:var(--muted)}.profile-row{display:flex;gap:14px;align-items:center}.profile-row img{width:90px;height:90px;object-fit:cover;border-radius:18px}.no-results{grid-column:1/-1}
+@media(max-width:850px){.hero-grid{grid-template-columns:1fr}.hero-art{min-height:270px}.grid{grid-template-columns:repeat(2,1fr)}.search-panel{grid-template-columns:1fr 1fr}.search-panel .btn{width:100%}.steps{grid-template-columns:repeat(2,1fr)}.navlinks{display:none}}
+@media(max-width:560px){.nav{height:62px}.brand{font-size:19px}.navright .btn{display:none}.hero{padding:38px 0}.hero-art{min-height:245px}.stats{gap:7px}.stat strong{font-size:18px}.grid{grid-template-columns:1fr}.section-head{align-items:start;flex-direction:column}.search-panel{grid-template-columns:1fr}.steps{grid-template-columns:1fr 1fr}.form-grid{grid-template-columns:1fr}.full{grid-column:auto}.slot-grid{grid-template-columns:repeat(3,1fr)}.appt{align-items:flex-start;flex-direction:column}.appt .card-actions{width:100%}}
+</style>
+</head>
+<body>
+<header class="topbar">
+ <div class="wrap nav">
+  <a class="brand" href="#" style="text-decoration:none;color:var(--text)"><span class="brandmark">✚</span><span>Medi<em>Book</em></span></a>
+  <nav class="navlinks"><a href="#hospitals">Hospitals</a><a href="#doctors">Doctors</a><a href="#how">How it works</a><a href="#appointments">My appointments</a></nav>
+  <div class="navright"><button class="iconbtn" id="themeBtn" title="Change appearance">☾</button><a class="btn small" href="#doctors">Find a Doctor</a></div>
+ </div>
+</header>
+<main>
+<section class="hero">
+ <div class="wrap hero-grid">
+  <div>
+   <div class="eyebrow">✦ Healthcare, made simpler · Nellore</div>
+   <h1>Care that fits<br>your <span>schedule.</span></h1>
+   <p>Discover hospitals and specialist doctors in Nellore. Explore doctor details, choose a convenient time and keep your appointment details in one place.</p>
+   <div class="hero-actions"><a class="btn" href="#doctors">Book an appointment →</a><a class="btn outline" href="#hospitals">Explore hospitals</a></div>
+   <div class="stats"><div class="stat"><strong>6</strong><small>Hospital listings</small></div><div class="stat"><strong>20+</strong><small>Doctor profiles</small></div><div class="stat"><strong>24/7</strong><small>Emergency listings*</small></div></div>
+  </div>
+  <div class="hero-art">
+   <div class="art-card art-mini"><div class="art-icon">🗓️</div><strong>Easy scheduling</strong><p style="margin:5px 0;color:#607789">Choose a date and available slot.</p></div>
+   <div class="art-card art-main"><div style="font-size:12px;color:#13816f;font-weight:800">MEDIBOOK APPOINTMENT</div><div class="art-icon">🩺</div><strong>Your care journey, organized.</strong><p style="margin:5px 0;color:#607789;font-size:13px">Doctor details, location and booking reference in one confirmation.</p></div>
+  </div>
+ </div>
+</section>
+<div class="wrap">
+ <div id="reminderBanner" class="reminder-banner"></div>
+</div>
+<section id="hospitals">
+ <div class="wrap">
+  <div class="section-head"><div><div class="eyebrow">NELLORE DIRECTORY</div><h2>Hospitals near you</h2><p>Explore hospital locations and departments.</p></div><span class="tiny">Hospital locations and official links</span></div>
+  <div class="grid" id="hospitalGrid"></div>
+ </div>
+</section>
+<section id="doctors" style="background:var(--surface2)">
+ <div class="wrap">
+  <div class="section-head"><div><div class="eyebrow">FIND YOUR SPECIALIST</div><h2>Meet our listed doctors</h2><p>Search by doctor, condition, specialty or hospital.</p></div></div>
+  <div class="search-panel">
+   <div class="field"><label>SEARCH DOCTOR / DISEASE</label><input id="searchInput" placeholder="e.g. cardiologist, diabetes, Dr. Reddy"></div>
+   <div class="field"><label>SPECIALIZATION</label><select id="specialtyFilter"><option value="">All specializations</option></select></div>
+   <div class="field"><label>HOSPITAL</label><select id="hospitalFilter"><option value="">All hospitals</option></select></div>
+   <button class="btn" id="searchBtn">Search</button>
+  </div>
+  <div class="chips" id="quickFilters">
+   <button class="chip active" data-specialty="">All doctors</button><button class="chip" data-specialty="Cardiology">Cardiology</button><button class="chip" data-specialty="Orthopedics">Orthopedics</button><button class="chip" data-specialty="Neurology">Neurology</button><button class="chip" data-specialty="Gynecology">Gynecology</button><button class="chip" data-specialty="Pediatrics">Pediatrics</button>
+  </div>
+  <p class="tiny" style="margin:14px 0">Hospital cards show an official hospital image when available, otherwise a Google Maps location preview. Verified doctor photographs are shown from official hospital pages; other profiles use initials rather than unrelated stock photos.</p>
+  <div class="grid" id="doctorGrid"></div>
+ </div>
+</section>
+<section id="how">
+ <div class="wrap">
+  <div class="section-head"><div><div class="eyebrow">SIMPLE PROCESS</div><h2>Book in four easy steps</h2><p>No account, registration or sign-in required.</p></div></div>
+  <div class="steps">
+   <div class="step"><b>01</b><h3>Choose a hospital</h3><p>Check the hospital address and available departments.</p></div>
+   <div class="step"><b>02</b><h3>Select a doctor</h3><p>Review specialty, conditions treated and sample schedule.</p></div>
+   <div class="step"><b>03</b><h3>Pick date & time</h3><p>Unavailable slots are disabled to prevent duplicate bookings in this browser.</p></div>
+   <div class="step"><b>04</b><h3>Save confirmation</h3><p>Get a booking reference and appointment reminder options.</p></div>
+  </div>
+ </div>
+</section>
+<section id="appointments" style="background:var(--surface2)">
+ <div class="wrap">
+  <div class="section-head"><div><div class="eyebrow">YOUR BOOKINGS</div><h2>My appointments</h2><p>Saved on this device only. No sign-in needed.</p></div><button class="btn outline small" id="enableNotify">Enable reminders</button></div>
+  <div id="appointmentList" class="appointments"></div>
+  <p class="tiny" style="margin-top:12px">Reminder note: browser notifications and in-page alerts work while this page is open or when you return to it. A static HTML page cannot reliably send background notifications when the browser is fully closed.</p>
+ </div>
+</section>
+</main>
+<footer><div class="wrap foot"><div><div class="brand" style="color:white"><span class="brandmark">✚</span><span>Medi<em>Book</em></span></div><p>A frontend demonstration of a healthcare appointment portal for Nellore, Andhra Pradesh. Sample booking data is stored locally in your browser.</p></div><div><strong>Quick links</strong><p><a href="#hospitals">Hospitals</a> · <a href="#doctors">Doctors</a> · <a href="#appointments">My appointments</a></p><p>For emergencies, contact local emergency services or visit the nearest emergency department.</p></div></div></footer>
+
+<div class="modal" id="bookingModal" role="dialog" aria-modal="true" aria-labelledby="bookingTitle">
+ <div class="modal-box">
+  <div class="modal-head"><h2 id="bookingTitle">Book an appointment</h2><button class="iconbtn" id="closeModal" aria-label="Close">×</button></div>
+  <div class="modal-content" id="bookingContent"></div>
+ </div>
+</div>
+<div class="modal" id="confirmationModal" role="dialog" aria-modal="true">
+ <div class="modal-box"><div class="modal-head"><h2>Appointment confirmed</h2><button class="iconbtn" id="closeConfirm">×</button></div><div class="modal-content" id="confirmationContent"></div></div>
+</div>
+<div class="toast" id="toast"></div>
+<script>
+const hospitals = [
+ {id:"apollo",name:"Apollo Specialty Hospitals",address:"16/111, 113, Muthukur Road, Pinakini Avenue, Ramji Nagar, Nellore, Andhra Pradesh – 524004",hours:"Hospital services: 24/7 (confirm OPD separately)",departments:"Cardiology, Orthopedics, Neurology, Neurosurgery, Gastroenterology, Oncology, Nephrology, Gynecology, Pediatrics, ENT, General Medicine, Urology",url:"https://www.apollohospitals.com/hospitals/apollo-specialty-hospitals-nellore",emoji:"🏥"},
+ {id:"medicover",name:"Medicover Hospitals",address:"NH-5, Chinthareddypalem Cross Road, Alahari Nagar, Chintareddy Palem, Nellore, Andhra Pradesh – 524002",hours:"Hospital hours: confirm with hospital",departments:"Cardiology, Neurology, Orthopedics, Gynecology, Pediatrics, Nephrology, Urology, Gastroenterology, ENT, Oncology, General Medicine",url:"https://www.medicoverhospitals.in/hospitals/andhra-pradesh/nellore/",emoji:"🏨"},
+ {id:"kims",name:"KIMS – Bollineni Super Speciality Hospital",address:"Ambedkar Nagar, Dargamitta, Nellore, Andhra Pradesh – 524003",hours:"Hospital hours: confirm with hospital",departments:"Cardiology and multispeciality services",url:"https://www.kimshospitals.com/",emoji:"🏥"},
+ {id:"kasa",name:"KASA Multispeciality Hospitals",address:"16/2/98/A, Dr. PL Rao Street, Pogathota, Nellore, Andhra Pradesh – 524001",hours:"Published OPD listing: 9:00 AM – 8:30 PM; verify before visit",departments:"Cardiology, Orthopedics, Gynecology, Pediatrics, Neurology, ENT, Dental, Internal Medicine, General Surgery",url:"https://kasahospitals.com/",emoji:"🏨"},
+ {id:"stjoseph",name:"St. Joseph's Hospital",address:"Near St. Joseph's Girls High School, Kapatipalem, Santhapet, Nellore, Andhra Pradesh – 524001",hours:"Published OPD listing: Mon–Sat 9:00 AM – 5:00 PM; verify before visit",departments:"General Medicine, Gynecology, Neurology, Orthopedics, Pediatrics, Nephrology, Dental, Diabetology, Pulmonology",url:"https://www.sjhnellore.in/",emoji:"🏥"},
+ {id:"enel",name:"ENEL Hospital",address:"24/7/231, Opposite Water Tank, Magunta Layout, Near Annamayya Circle, Nellore, Andhra Pradesh",hours:"Hospital hours: confirm with hospital",departments:"Cardiology, General Medicine, General Surgery, Nephrology, Urology, Gynecology, Orthopedics, Neurosurgery, Emergency Medicine",url:"",emoji:"🏨"},
+ {id:"narayana",name:"Narayana Medical College & Hospital",address:"Chinthareddypalem, Nellore, Andhra Pradesh – 524003",hours:"24×7 healthcare services; confirm OPD timings",departments:"General Medicine, Surgery, Cardiology, Neurology, Orthopedics, Pediatrics, Gynecology, Emergency Care",url:"https://narayanamedicalcollege.com/infrastructure/hospital/",image:"https://narayanamedicalcollege.com/wp-content/uploads/2026/08/nmc-hospital.jpg",emoji:"🏥"}
+];
+const doctors = [
+ {id:"a1",name:"Dr. Cheemala Vikram Reddy",specialty:"Orthopedics",hospital:"apollo",exp:"5+ years",qual:"MBBS; postgraduate orthopedic training (verify)",fee:500,conditions:"Bone pain, joint problems, fractures and orthopedic conditions",days:"Mon–Sat",hours:"09:00 AM–12:00 PM",gender:"men",photo:11,image:"https://drupal-cdn-hfaeddcdbng5hfbg.a01.azurefd.net/sites/default/files/2026-06/dr-cheemala-vikram-reddy.jpg",profileUrl:"https://www.apollohospitals.com/doctors/orthopedician/nellore/dr-cheemala-vikram-reddy"},
+ {id:"a2",name:"Dr. Tanguturu Vidya Saran Reddy",specialty:"Internal Medicine",hospital:"apollo",exp:"8+ years",qual:"MBBS, MD General Medicine (verify)",fee:500,conditions:"Adult healthcare and general medical conditions",days:"Mon–Sat",hours:"10:00 AM–01:00 PM",gender:"men",photo:32},
+ {id:"a3",name:"Dr. Mohammad Sharfraz Ahamed",specialty:"Endocrinology",hospital:"apollo",exp:"6+ years",qual:"Verify with hospital",fee:600,conditions:"Diabetes, thyroid and hormonal disorders",days:"Mon–Sat",hours:"05:00 PM–08:00 PM",gender:"men",photo:46},
+ {id:"a4",name:"Dr. G. V. V. Prasad Reddy",specialty:"Oncology",hospital:"apollo",exp:"7+ years",qual:"Verify with hospital",fee:700,conditions:"Cancer evaluation and oncology care",days:"Mon–Fri",hours:"10:00 AM–01:00 PM",gender:"men",photo:52},
+ {id:"a5",name:"Dr. Rakesh V.",specialty:"Nephrology",hospital:"apollo",exp:"4+ years",qual:"Verify with hospital",fee:600,conditions:"Kidney-related conditions",days:"Mon–Sat",hours:"09:30 AM–12:30 PM",gender:"men",photo:60},
+ {id:"a6",name:"Dr. Rajmohan Reddy P",specialty:"Pain & Rehabilitation Medicine",hospital:"apollo",exp:"21+ years",qual:"Verify with hospital",fee:500,conditions:"Chronic pain and rehabilitation",days:"Mon–Sat",hours:"04:00 PM–07:00 PM",gender:"men",photo:68},
+ {id:"a7",name:"Dr. P. Hima Bindhu",specialty:"Gastroenterology",hospital:"apollo",exp:"5+ years",qual:"Verify with hospital",fee:600,conditions:"Digestive and liver-related conditions",days:"Mon–Sat",hours:"09:00 AM–12:00 PM",gender:"women",photo:44},
+ {id:"a8",name:"Dr. Raja Sekhar K",specialty:"General Surgery",hospital:"apollo",exp:"13+ years",qual:"Verify with hospital",fee:600,conditions:"General surgical conditions",days:"Mon–Sat",hours:"11:00 AM–02:00 PM",gender:"men",photo:70},
+ {id:"a9",name:"Dr. Pavuluru Sreenivasa Rao",specialty:"Plastic Surgery",hospital:"apollo",exp:"15+ years",qual:"Verify with hospital",fee:700,conditions:"Plastic and reconstructive surgery concerns",days:"Mon–Fri",hours:"05:00 PM–07:00 PM",gender:"men",photo:75},
+ {id:"a10",name:"Dr. Pandala Sravanthi",specialty:"Gynecology",hospital:"apollo",exp:"9+ years",qual:"Verify with hospital",fee:500,conditions:"Women's reproductive health and pregnancy care",days:"Mon–Sat",hours:"09:00 AM–12:00 PM",gender:"women",photo:49},
+ {id:"a11",name:"Dr. Sharmili Nousheen",specialty:"Cardiology",hospital:"apollo",exp:"Not listed",qual:"Verify with hospital",fee:700,conditions:"Heart and cardiac conditions",days:"Confirm with hospital",hours:"Sample: 10:00 AM–01:00 PM",gender:"women",photo:55},
+ {id:"m1",name:"Dr. V. Sita Lakshmi",specialty:"Gynecology",hospital:"medicover",exp:"30 years",qual:"MBBS, MD, DGO (verify)",fee:600,conditions:"Women's health and pregnancy care",days:"Mon–Sat",hours:"09:00 AM–12:00 PM",gender:"women",photo:32},
+ {id:"m2",name:"Dr. Ambavarapu Venkateswara Reddy",specialty:"Plastic Surgery",hospital:"medicover",exp:"30 years",qual:"Verify with hospital",fee:700,conditions:"Plastic and reconstructive surgery",days:"Confirm with hospital",hours:"Sample: 10:00 AM–01:00 PM",gender:"men",photo:12},
+ {id:"m3",name:"Dr. G. Vara Prasada Rao",specialty:"Surgical Gastroenterology",hospital:"medicover",exp:"30 years",qual:"Verify with hospital",fee:700,conditions:"Digestive system surgical conditions",days:"Confirm with hospital",hours:"Sample: 09:00 AM–12:00 PM",gender:"men",photo:15},
+ {id:"m4",name:"Dr. Mekala Venkata Sudhakar",specialty:"Orthopedics",hospital:"medicover",exp:"28 years",qual:"Verify with hospital",fee:600,conditions:"Bone and joint conditions",days:"Mon–Sat",hours:"10:00 AM–01:00 PM",gender:"men",photo:18},
+ {id:"m5",name:"Dr. Pinniboyana Vijaya Kumar",specialty:"General Medicine",hospital:"medicover",exp:"26 years",qual:"Verify with hospital",fee:500,conditions:"General medical conditions",days:"Mon–Sat",hours:"09:00 AM–12:00 PM",gender:"men",photo:20},
+ {id:"m6",name:"Dr. P. Deekshanti Narayan",specialty:"Neurology",hospital:"medicover",exp:"25 years",qual:"Verify with hospital",fee:650,conditions:"Brain and nervous system conditions",days:"Confirm with hospital",hours:"Sample: 04:00 PM–07:00 PM",gender:"men",photo:24},
+ {id:"m7",name:"Dr. K. Sasidhar Reddy",specialty:"Orthopedics",hospital:"medicover",exp:"23 years",qual:"Verify with hospital",fee:600,conditions:"Bone and joint conditions",days:"Mon–Sat",hours:"09:00 AM–12:00 PM",gender:"men",photo:25},
+ {id:"m8",name:"Dr. Dudekula Balakhaseem",specialty:"Neurology",hospital:"medicover",exp:"23 years",qual:"Verify with hospital",fee:650,conditions:"Neurological conditions",days:"Confirm with hospital",hours:"Sample: 10:00 AM–01:00 PM",gender:"men",photo:29},
+ {id:"m9",name:"Dr. Nagendra Kadapa",specialty:"ENT",hospital:"medicover",exp:"21 years",qual:"Verify with hospital",fee:500,conditions:"Ear, nose and throat conditions",days:"Mon–Sat",hours:"11:00 AM–02:00 PM",gender:"men",photo:34},
+ {id:"m10",name:"Dr. C. Vijay Amarnath Reddy",specialty:"Interventional Cardiology",hospital:"medicover",exp:"21 years",qual:"Verify with hospital",fee:700,conditions:"Heart and coronary conditions",days:"Confirm with hospital",hours:"Sample: 09:00 AM–12:00 PM",gender:"men",photo:38},
+ {id:"m11",name:"Dr. M. Ramesh Babu",specialty:"Surgical Oncology",hospital:"medicover",exp:"19 years",qual:"Verify with hospital",fee:700,conditions:"Cancer surgery and oncology care",days:"Confirm with hospital",hours:"Sample: 05:00 PM–07:00 PM",gender:"men",photo:42},
+ {id:"k1",name:"Dr. Chejarla Sesha Srinivasa Raju",specialty:"Interventional Cardiology",hospital:"kims",exp:"Profile-listed senior consultant",qual:"Chief Consultant & Head of Cardiology (verify)",fee:700,conditions:"Heart and structural heart conditions",days:"Confirm with hospital",hours:"Sample: 10:00 AM–01:00 PM",gender:"men",photo:48,image:"https://assets.kimshospitals.com/images/doctors/dr-cs-srinivasa-raju-cardiology_1770284282.jpg",profileUrl:"https://www.kimshospitals.com/nellore/speciality/cardiology/team/"},
+ {id:"s1",name:"Dr. N. Sri Chandan Reddy",specialty:"Cardiology",hospital:"stjoseph",exp:"Not listed",qual:"MBBS, MD (verify)",fee:500,conditions:"Cardiac conditions",days:"Confirm with hospital",hours:"Sample: 09:00 AM–12:00 PM",gender:"men",photo:51},
+ {id:"s2",name:"Dr. Guru Prasad",specialty:"Pediatrics",hospital:"stjoseph",exp:"Not listed",qual:"MBBS, MD Pediatrics (verify)",fee:400,conditions:"Child health and pediatric conditions",days:"Confirm with hospital",hours:"Sample: 10:00 AM–01:00 PM",gender:"men",photo:57}
+];
+const demoSlots=["09:00 AM","09:15 AM","09:30 AM","09:45 AM","10:00 AM","10:15 AM","10:30 AM","10:45 AM","11:00 AM","11:15 AM","11:30 AM","11:45 AM","05:00 PM","05:15 PM","05:30 PM","05:45 PM","06:00 PM","06:15 PM","06:30 PM","06:45 PM"];
+const $=s=>document.querySelector(s);
+const storageKey="medibook_appointments_v1";
+let appointments=JSON.parse(localStorage.getItem(storageKey)||"[]");
+let currentDoctor=null, selectedSlot=null;
+const hospitalById=id=>hospitals.find(h=>h.id===id);
+const escapeHTML=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const dateText=d=>new Date(d+"T00:00:00").toLocaleDateString("en-IN",{weekday:"short",day:"numeric",month:"short",year:"numeric"});
+function save(){localStorage.setItem(storageKey,JSON.stringify(appointments))}
+function toast(msg){let t=$("#toast");t.textContent=msg;t.classList.add("show");setTimeout(()=>t.classList.remove("show"),3600)}
+function renderHospitals(){
+ $("#hospitalGrid").innerHTML=hospitals.map(h=>`<article class="card"><div class="hospital-img">${h.image?`<img loading="lazy" src="${h.image}" alt="${escapeHTML(h.name)} hospital" onerror="this.remove();this.parentElement.insertAdjacentHTML('afterbegin','<span class="hospital-fallback">🏥</span>')">`:h.emoji}<span>NELLORE, AP</span></div><div class="card-body"><h3>${escapeHTML(h.name)}</h3><p>📍 ${escapeHTML(h.address)}</p><p>🕒 ${escapeHTML(h.hours)}</p><div class="tagrow">${h.departments.split(",").slice(0,4).map(x=>`<span class="tag">${escapeHTML(x.trim())}</span>`).join("")}</div><div class="card-actions"><a class="btn outline small" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(h.name+" "+h.address)}">Directions</a><button class="btn small" onclick="filterByHospital('${h.id}')">View doctors</button></div>${h.url?`<p><a class="tiny" target="_blank" rel="noopener" href="${h.url}">Official hospital website ↗</a></p>`:""}</div></article>`).join("");
+}
+function renderFilters(){
+ const specs=[...new Set(doctors.map(d=>d.specialty))].sort();
+ $("#specialtyFilter").innerHTML='<option value="">All specializations</option>'+specs.map(s=>`<option>${escapeHTML(s)}</option>`).join("");
+ $("#hospitalFilter").innerHTML='<option value="">All hospitals</option>'+hospitals.map(h=>`<option value="${h.id}">${escapeHTML(h.name)}</option>`).join("");
+}
+function renderDoctors(){
+ const q=$("#searchInput").value.toLowerCase().trim(), spec=$("#specialtyFilter").value, hosp=$("#hospitalFilter").value;
+ const list=doctors.filter(d=>{const h=hospitalById(d.hospital);return (!spec||d.specialty===spec)&&(!hosp||d.hospital===hosp)&&(!q||[d.name,d.specialty,d.conditions,h.name,h.address].join(" ").toLowerCase().includes(q))});
+ $("#doctorGrid").innerHTML=list.length?list.map(d=>{const h=hospitalById(d.hospital);return `<article class="card doctor-card"><div class="doctor-top">${d.image?`<img class="doctor-photo" loading="lazy" src="${d.image}" alt="${escapeHTML(d.name)} official profile photo" onerror="this.outerHTML='<div class=\"doctor-avatar\">${escapeHTML(d.name.split(' ').filter(Boolean).slice(1).map(x=>x[0]).join('').slice(0,2))}</div>'">`:`<div class="doctor-avatar" aria-label="Doctor initials">${escapeHTML(d.name.split(' ').filter(Boolean).slice(1).map(x=>x[0]).join('').slice(0,2))}</div>`}<div><h3>${escapeHTML(d.name)}</h3><div class="specialty">${escapeHTML(d.specialty)}</div><div class="tiny">${escapeHTML(d.exp)} experience*</div></div></div><div class="doctor-meta"><div>HOSPITAL<strong>${escapeHTML(h.name)}</strong></div><div>CONSULTATION FEE<strong>₹${d.fee} (demo)</strong></div><div>AVAILABLE DAYS<strong>${escapeHTML(d.days)}</strong></div><div>CONSULTATION HOURS<strong>${escapeHTML(d.hours)}</strong></div></div><p><strong>Conditions treated:</strong> ${escapeHTML(d.conditions)}</p><p><strong>Hospital address:</strong> ${escapeHTML(h.address)}</p><div class="availability-note">*Sample availability. Confirm current doctor schedule with hospital.</div><div class="card-actions"><button class="btn outline small" onclick="showDoctor('${d.id}')">View profile</button><button class="btn small" onclick="openBooking('${d.id}')">Book appointment</button></div></article>`}).join(""):'<div class="empty no-results">No matching doctors found. Try another search or specialization.</div>';
+}
+function filterByHospital(id){$("#hospitalFilter").value=id;$("#searchInput").value="";renderDoctors();location.hash="#doctors"}
+function showDoctor(id){const d=doctors.find(x=>x.id===id),h=hospitalById(d.hospital);toast(`${d.name} · ${d.specialty} · ${h.name}. Schedule is demonstration data.`)}
+function openBooking(id){
+ currentDoctor=doctors.find(d=>d.id===id);selectedSlot=null;
+ const h=hospitalById(currentDoctor.hospital),today=new Date(),minDate=new Date(today.getTime()-today.getTimezoneOffset()*60000).toISOString().slice(0,10);
+ $("#bookingContent").innerHTML=`<div class="profile-row">${currentDoctor.image?`<img src="${currentDoctor.image}" alt="${escapeHTML(currentDoctor.name)} official profile photo">`:`<div class="doctor-avatar">${escapeHTML(currentDoctor.name.split(" ").filter(Boolean).slice(1).map(x=>x[0]).join("").slice(0,2))}</div>`}<div><strong>${escapeHTML(currentDoctor.name)}</strong><div class="specialty">${escapeHTML(currentDoctor.specialty)}</div><div class="tiny">${escapeHTML(h.name)}</div></div></div><div class="notice dark-notice">Sample appointment schedule only. Please confirm the doctor's actual OPD timing with the hospital before travelling.</div><div class="form-grid"><div class="field full"><label>HOSPITAL LOCATION</label><div class="tiny">${escapeHTML(h.address)}</div></div><div class="field"><label>APPOINTMENT DATE</label><input type="date" id="bookDate" min="${minDate}" value="${minDate}"></div><div class="field"><label>CONSULTATION FEE</label><input value="₹${currentDoctor.fee} (demo)" disabled></div><div class="field full"><label>AVAILABLE TIME SLOTS · 15 MINUTES EACH</label><div class="slot-grid" id="slotGrid"></div><div class="tiny">Slots are demonstration slots. Booked slots in this browser will be disabled.</div></div><div class="field"><label>YOUR FULL NAME</label><input id="patientName" placeholder="Enter your name" maxlength="70"></div><div class="field"><label>AGE</label><input id="patientAge" type="number" min="1" max="120" placeholder="Age"></div><div class="field"><label>MOBILE NUMBER</label><input id="patientPhone" type="tel" maxlength="10" placeholder="10-digit mobile number"></div><div class="field"><label>EMAIL (OPTIONAL)</label><input id="patientEmail" type="email" placeholder="name@example.com"></div><div class="field full"><label>REASON FOR VISIT (OPTIONAL)</label><textarea id="patientReason" rows="2" placeholder="Brief reason for consultation"></textarea></div></div><div class="modal-actions"><button class="btn soft" onclick="closeBooking()">Cancel</button><button class="btn" id="confirmBooking">Confirm appointment</button></div>`;
+ $("#bookingModal").classList.add("open");
+ $("#bookDate").addEventListener("change",renderSlots);renderSlots();
+ $("#confirmBooking").addEventListener("click",confirmBooking);
+}
+function closeBooking(){$("#bookingModal").classList.remove("open")}
+function renderSlots(){
+ const date=$("#bookDate").value, grid=$("#slotGrid");if(!date)return;
+ const now=new Date(),isToday=date===new Date(now.getTime()-now.getTimezoneOffset()*60000).toISOString().slice(0,10);
+ grid.innerHTML=demoSlots.map(slot=>{
+  const booked=appointments.some(a=>a.doctorId===currentDoctor.id&&a.date===date&&a.slot===slot&&a.status==="Confirmed");
+  const [time,ampm]=slot.split(" "),[hh,mm]=time.split(":").map(Number);let h=hh%12+(ampm==="PM"?12:0);
+  const past=isToday&&(h<now.getHours()||(h===now.getHours()&&mm<=now.getMinutes()));
+  const disabled=booked||past;
+  return `<button class="slot ${selectedSlot===slot?"selected":""}" ${disabled?"disabled":""} data-slot="${slot}" title="${booked?"Already booked":past?"Time has passed":"Available"}">${slot}${booked?" · Booked":past?" · Past":""}</button>`;
+ }).join("");
+ grid.querySelectorAll(".slot:not(:disabled)").forEach(b=>b.addEventListener("click",()=>{selectedSlot=b.dataset.slot;renderSlots()}));
+}
+function confirmBooking(){
+ const name=$("#patientName").value.trim(),age=Number($("#patientAge").value),phone=$("#patientPhone").value.trim(),email=$("#patientEmail").value.trim(),date=$("#bookDate").value,reason=$("#patientReason").value.trim();
+ if(!name||!age||age<1||age>120||!/^[6-9]\d{9}$/.test(phone)){toast("Enter your name, valid age and 10-digit Indian mobile number.");return}
+ if(email&&!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)){toast("Enter a valid email address.");return}
+ if(!selectedSlot){toast("Please select an available appointment time.");return}
+ if(appointments.some(a=>a.doctorId===currentDoctor.id&&a.date===date&&a.slot===selectedSlot&&a.status==="Confirmed")){toast("This slot was just booked. Please select another time.");renderSlots();return}
+ const h=hospitalById(currentDoctor.hospital),id="MB"+Date.now().toString().slice(-9);
+ const appt={id,doctorId:currentDoctor.id,doctor:currentDoctor.name,specialty:currentDoctor.specialty,hospital:h.name,address:h.address,fee:currentDoctor.fee,date,slot:selectedSlot,name,age,phone,email,reason,status:"Confirmed",created:new Date().toISOString()};
+ appointments.push(appt);save();closeBooking();renderAppointments();showConfirmation(appt);scheduleReminder(appt);toast("Appointment saved on this device.");
+}
+function showConfirmation(a){
+ $("#confirmationContent").innerHTML=`<div style="text-align:center;padding:10px 0 18px"><div style="font-size:44px">✅</div><h2 style="margin:8px 0">You're booked!</h2><p class="muted">Your demo appointment has been saved on this device.</p><div class="tag" style="font-size:14px">Booking ID: ${escapeHTML(a.id)}</div></div><div class="doctor-meta"><div>PATIENT<strong>${escapeHTML(a.name)}</strong></div><div>DOCTOR<strong>${escapeHTML(a.doctor)}</strong></div><div>DATE<strong>${dateText(a.date)}</strong></div><div>TIME<strong>${escapeHTML(a.slot)}</strong></div><div>HOSPITAL<strong>${escapeHTML(a.hospital)}</strong></div><div>FEE<strong>₹${a.fee} (demo)</strong></div></div><p class="tiny"><strong>Address:</strong> ${escapeHTML(a.address)}</p><div class="notice">Please arrive 15 minutes early and call the hospital to confirm the doctor is available. This is a frontend demo booking, not a confirmed hospital appointment.</div><div class="modal-actions"><button class="btn outline" onclick="downloadICS('${a.id}')">Add to calendar</button><button class="btn" onclick="printAppointment('${a.id}')">Print details</button></div>`;
+ $("#confirmationModal").classList.add("open");
+}
+function closeConfirm(){$("#confirmationModal").classList.remove("open")}
+function renderAppointments(){
+ const list=$("#appointmentList");
+ if(!appointments.length){list.innerHTML='<div class="empty"><div style="font-size:30px">🗓️</div><strong>No appointments yet</strong><p>When you book a doctor, your appointments will appear here. No sign-in required.</p></div>';return}
+ list.innerHTML=appointments.slice().sort((a,b)=>(a.date+a.slot).localeCompare(b.date+b.slot)).map(a=>`<article class="appt"><div><span class="status">${a.status}</span><h3>${escapeHTML(a.doctor)} · ${escapeHTML(a.specialty)}</h3><p>👤 ${escapeHTML(a.name)} · Booking ID: ${escapeHTML(a.id)}</p><p>📅 ${dateText(a.date)} at ${escapeHTML(a.slot)}</p><p>🏥 ${escapeHTML(a.hospital)}</p><p>📍 ${escapeHTML(a.address)}</p></div><div class="card-actions">${a.status==="Confirmed"?`<button class="btn outline small" onclick="downloadICS('${a.id}')">Calendar</button><button class="btn danger small" onclick="cancelAppointment('${a.id}')">Cancel</button>`:""}</div></article>`).join("");
+}
+function cancelAppointment(id){const a=appointments.find(x=>x.id===id);if(!a||a.status!=="Confirmed")return;if(!confirm("Cancel this appointment? Its time slot will become available again."))return;a.status="Cancelled";save();renderAppointments();toast("Appointment cancelled. The slot is available again.");}
+function downloadICS(id){
+ const a=appointments.find(x=>x.id===id);if(!a)return;
+ const [t,ampm]=a.slot.split(" "),[hh,mm]=t.split(":").map(Number);let h=hh%12+(ampm==="PM"?12:0);
+ const start=new Date(a.date+"T"+String(h).padStart(2,"0")+":"+String(mm).padStart(2,"0")+":00");
+ const end=new Date(start.getTime()+15*60000),fmt=d=>d.toISOString().replace(/[-:]/g,"").replace(/\.\d{3}/,"");
+ const ics=`BEGIN:VCALENDAR\r\nVERSION:2.0\r\nPRODID:-//MediBook//Appointment//EN\r\nBEGIN:VEVENT\r\nUID:${a.id}@medibook.local\r\nDTSTAMP:${fmt(new Date())}\r\nDTSTART:${fmt(start)}\r\nDTEND:${fmt(end)}\r\nSUMMARY:MediBook appointment - ${a.doctor}\r\nLOCATION:${a.hospital}, ${a.address}\r\nDESCRIPTION:Demo booking ${a.id}. Confirm timing with hospital before visiting.\r\nBEGIN:VALARM\r\nTRIGGER:-PT1H\r\nACTION:DISPLAY\r\nDESCRIPTION:Your MediBook appointment is in one hour\r\nEND:VALARM\r\nEND:VEVENT\r\nEND:VCALENDAR`;
+ const blob=new Blob([ics],{type:"text/calendar"}),url=URL.createObjectURL(blob),link=document.createElement("a");link.href=url;link.download=a.id+".ics";link.click();URL.revokeObjectURL(url);
+}
+function printAppointment(id){const a=appointments.find(x=>x.id===id);if(!a)return;const w=window.open("","_blank");w.document.write(`<h1>MediBook appointment</h1><h2>${escapeHTML(a.doctor)}</h2><p>Booking ID: ${escapeHTML(a.id)}</p><p>Patient: ${escapeHTML(a.name)}</p><p>Date: ${dateText(a.date)} · ${escapeHTML(a.slot)}</p><p>Hospital: ${escapeHTML(a.hospital)}</p><p>Address: ${escapeHTML(a.address)}</p><p>Demo booking only. Confirm with hospital.</p>`);w.document.close();w.print();}
+function scheduleReminder(a){
+ if(!("Notification" in window))return;
+ if(Notification.permission==="granted"){
+  const ms=new Date(a.date+"T00:00:00").getTime()+slotMinutes(a.slot)*60000-Date.now()-60*60*1000;
+  if(ms>0&&ms<2147480000)setTimeout(()=>new Notification("MediBook appointment reminder",{body:`Your appointment with ${a.doctor} is at ${a.slot}. ${a.hospital}`}),ms);
+ }
+}
+function slotMinutes(slot){const [t,ampm]=slot.split(" "),[hh,mm]=t.split(":").map(Number);return ((hh%12)+(ampm==="PM"?12:0))*60+mm}
+async function enableReminders(){if(!("Notification"in window)){toast("Browser notifications are not supported here.");return}const p=await Notification.requestPermission();toast(p==="granted"?"Reminders enabled while this page is open.":"Notification permission was not granted.");checkReminders()}
+function checkReminders(){
+ const now=Date.now(),soon=appointments.filter(a=>a.status==="Confirmed").map(a=>({...a,when:new Date(a.date+"T00:00:00").getTime()+slotMinutes(a.slot)*60000})).filter(a=>a.when>now&&a.when-now<=24*60*60*1000);
+ const banner=$("#reminderBanner");
+ if(soon.length){banner.classList.add("show");banner.innerHTML="<strong>⏰ Upcoming appointment reminder</strong><br>"+soon.map(a=>`${escapeHTML(a.name)}, you have an appointment with <strong>${escapeHTML(a.doctor)}</strong> on ${dateText(a.date)} at ${escapeHTML(a.slot)} at ${escapeHTML(a.hospital)}.`).join("<br>");}
+ else banner.classList.remove("show");
+ if("Notification"in window&&Notification.permission==="granted"){
+  const notified=JSON.parse(sessionStorage.getItem("medibook_notified")||"[]");
+  soon.forEach(a=>{if(!notified.includes(a.id)){new Notification("Upcoming MediBook appointment",{body:`${a.doctor} · ${dateText(a.date)} · ${a.slot}`});notified.push(a.id)}});sessionStorage.setItem("medibook_notified",JSON.stringify(notified));
+ }
+}
+function initTheme(){const saved=localStorage.getItem("medibook_theme");if(saved)document.documentElement.dataset.theme=saved;$("#themeBtn").textContent=document.documentElement.dataset.theme==="dark"?"☀":"☾"}
+$("#themeBtn").addEventListener("click",()=>{const next=document.documentElement.dataset.theme==="dark"?"light":"dark";document.documentElement.dataset.theme=next;localStorage.setItem("medibook_theme",next);$("#themeBtn").textContent=next==="dark"?"☀":"☾"});
+$("#searchBtn").addEventListener("click",renderDoctors);$("#searchInput").addEventListener("input",renderDoctors);$("#specialtyFilter").addEventListener("change",renderDoctors);$("#hospitalFilter").addEventListener("change",renderDoctors);
+$("#quickFilters").addEventListener("click",e=>{const b=e.target.closest("[data-specialty]");if(!b)return;$("#specialtyFilter").value=b.dataset.specialty;document.querySelectorAll(".chip").forEach(c=>c.classList.toggle("active",c===b));renderDoctors()});
+$("#closeModal").addEventListener("click",closeBooking);$("#closeConfirm").addEventListener("click",closeConfirm);$("#bookingModal").addEventListener("click",e=>{if(e.target.id==="bookingModal")closeBooking()});$("#confirmationModal").addEventListener("click",e=>{if(e.target.id==="confirmationModal")closeConfirm()});$("#enableNotify").addEventListener("click",enableReminders);
+initTheme();renderHospitals();renderFilters();renderDoctors();renderAppointments();checkReminders();
+setInterval(checkReminders,60000);
+</script>
+</body>
+</html>
